@@ -1,0 +1,26 @@
+{
+  "link": "https://polyhaven.com/a/brushed_concrete_03",
+  "license": "CC0",
+  "entries": {
+    "brushed_concrete_03_Diffuse.jpg": {
+      "size": 3726708,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_03/brushed_concrete_03_diff_2k.jpg",
+      "md5": "47306c2e0ac2b2b15c40b18099533776"
+    },
+    "brushed_concrete_03_Rough.jpg": {
+      "size": 2118195,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_03/brushed_concrete_03_rough_2k.jpg",
+      "md5": "cc88c12b1244a9be569e5863996ba3d6"
+    },
+    "brushed_concrete_03_nor_gl.jpg": {
+      "size": 4884411,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_03/brushed_concrete_03_nor_gl_2k.jpg",
+      "md5": "a77e1091e6b2058c02ff68235454ff4e"
+    },
+    "brushed_concrete_03_Displacement.jpg": {
+      "size": 2007167,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_03/brushed_concrete_03_disp_2k.jpg",
+      "md5": "a66eb0c16aadbb5954ea96235c01e02f"
+    }
+  }
+}

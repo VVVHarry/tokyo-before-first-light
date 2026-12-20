@@ -1,0 +1,26 @@
+{
+  "link": "https://polyhaven.com/a/gravel_concrete_02",
+  "license": "CC0",
+  "entries": {
+    "gravel_concrete_02_Diffuse.jpg": {
+      "size": 3926577,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_02/gravel_concrete_02_diff_2k.jpg",
+      "md5": "ee4ea02959195ffbc55fd01d39d5bf56"
+    },
+    "gravel_concrete_02_Rough.jpg": {
+      "size": 1714283,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_02/gravel_concrete_02_rough_2k.jpg",
+      "md5": "3fa933f32896ca5546965fbdc6f13a02"
+    },
+    "gravel_concrete_02_nor_gl.jpg": {
+      "size": 4903553,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_02/gravel_concrete_02_nor_gl_2k.jpg",
+      "md5": "4aa19f691956c21929e3d87895a09e2c"
+    },
+    "gravel_concrete_02_Displacement.jpg": {
+      "size": 1886722,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_02/gravel_concrete_02_disp_2k.jpg",
+      "md5": "56f12fcb3aa1e14527ae6647f91ab4c2"
+    }
+  }
+}

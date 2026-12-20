@@ -1,0 +1,599 @@
+{
+  "audio": {
+    "audio/cinema/mix/始発以前.m4a": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "time_base": "1/48000",
+      "start_time": "0.000000",
+      "duration_ts": 10224000,
+      "duration": "213.000000",
+      "bit_rate": "313645",
+      "sha256": "e476d8ce430ab66e3ca5b737b044cd0d433660f9cade46992d399c54e54e4189",
+      "decoded_samples_per_channel": 10224000,
+      "peaks_dBFS": [
+        -2.909,
+        -2.804
+      ]
+    },
+    "audio/cinema/mix/始発以前.wav": {
+      "codec_name": "pcm_s24le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "time_base": "1/48000",
+      "duration_ts": 10224000,
+      "duration": "213.000000",
+      "bit_rate": "2304000",
+      "sha256": "5847b69807ab52b6566f9d71290913e2a9e9c3683301dd3ea2179be0c97b68f5",
+      "decoded_samples_per_channel": 10224000,
+      "peaks_dBFS": [
+        -2.896,
+        -2.797
+      ]
+    },
+    "audio/cinema/stems/01_city.wav": {
+      "codec_name": "pcm_f32le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "time_base": "1/48000",
+      "duration_ts": 10224000,
+      "duration": "213.000000",
+      "bit_rate": "3072000",
+      "sha256": "c3f83c18cf8e0c7f8bc27c2250fc0e71703ee33347ac66659ce2c9417adc7d00",
+      "decoded_samples_per_channel": 10224000,
+      "peaks_dBFS": [
+        -21.233,
+        -20.994
+      ]
+    },
+    "audio/cinema/stems/02_rail.wav": {
+      "codec_name": "pcm_f32le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "time_base": "1/48000",
+      "duration_ts": 10224000,
+      "duration": "213.000000",
+      "bit_rate": "3072000",
+      "sha256": "88d296b071ccd2bd165c4e77b4e2f1c98bc62d5df98a4a12df05606f506833c6",
+      "decoded_samples_per_channel": 10224000,
+      "peaks_dBFS": [
+        -9.071,
+        -6.936
+      ]
+    },
+    "audio/cinema/stems/03_hardware.wav": {
+      "codec_name": "pcm_f32le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "time_base": "1/48000",
+      "duration_ts": 10224000,
+      "duration": "213.000000",
+      "bit_rate": "3072000",
+      "sha256": "5af125c5aeead8bf5a4b7c661ff14eb4a2ce72ca5884f9224e62b8fdde75fc7d",
+      "decoded_samples_per_channel": 10224000,
+      "peaks_dBFS": [
+        -17.395,
+        -18.751
+      ]
+    },
+    "audio/cinema/stems/04_signals.wav": {
+      "codec_name": "pcm_f32le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "time_base": "1/48000",
+      "duration_ts": 10224000,
+      "duration": "213.000000",
+      "bit_rate": "3072000",
+      "sha256": "647bd92b912cb00bdb0ff4ba94016bc8eb73f9294a11be00b438e85c907d635b",
+      "decoded_samples_per_channel": 10224000,
+      "peaks_dBFS": [
+        -12.857,
+        -11.711
+      ]
+    },
+    "audio/cinema/stems/05_music.wav": {
+      "codec_name": "pcm_f32le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "time_base": "1/48000",
+      "duration_ts": 10224000,
+      "duration": "213.000000",
+      "bit_rate": "3072000",
+      "sha256": "879a843df67eed652200d182e286d4ca129adc7498e507cf09be9c9d02ff51fc",
+      "decoded_samples_per_channel": 10224000,
+      "peaks_dBFS": [
+        -13.261,
+        -9.457
+      ]
+    },
+    "audio/departures/A17_Signal-A.mid": {
+      "type": 1,
+      "tracks": 3,
+      "ppq": 960,
+      "length_s": 4.51406,
+      "note_on": 25,
+      "overlapping_notes": 0,
+      "unclosed": 0,
+      "sha256": "eb9d107d4635d217867dfc2aeee3d64adc0ad09f812064d24b91e72018e1ac06"
+    },
+    "audio/departures/A17_Signal-A.wav": {
+      "codec_name": "pcm_s16le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 1,
+      "time_base": "1/48000",
+      "duration_ts": 279840,
+      "duration": "5.830000",
+      "bit_rate": "768000",
+      "sha256": "cde83d9675d7a1a1915f5a193a88601f513c0f42cf4e4ae349ee6df117617315",
+      "decoded_samples_per_channel": 279840,
+      "peaks_dBFS": [
+        -2.147
+      ]
+    },
+    "audio/departures/JC03_JR-SH2-1.mid": {
+      "type": 1,
+      "tracks": 3,
+      "ppq": 960,
+      "length_s": 7.29062,
+      "note_on": 48,
+      "overlapping_notes": 0,
+      "unclosed": 0,
+      "sha256": "92673a26401407d258327c2d7f6ca154f504078e6a4374f16c0460b0a0fc16cc"
+    },
+    "audio/departures/JC03_JR-SH2-1.wav": {
+      "codec_name": "pcm_s16le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 1,
+      "time_base": "1/48000",
+      "duration_ts": 442080,
+      "duration": "9.210000",
+      "bit_rate": "768000",
+      "sha256": "3e5559bf1ac6e5b3b29bd3e50c17c470a7e9ff962d6f22efbea92f6ac528fac2",
+      "decoded_samples_per_channel": 442080,
+      "peaks_dBFS": [
+        -2.125
+      ]
+    },
+    "audio/departures/M20_TR40_Gentle-Train.mid": {
+      "type": 1,
+      "tracks": 4,
+      "ppq": 960,
+      "length_s": 4.70885,
+      "note_on": 71,
+      "overlapping_notes": 0,
+      "unclosed": 0,
+      "sha256": "bc72a20a500d88384cc703da0c27279c56f75737e596d02fed172ff1e1937ca4"
+    },
+    "audio/departures/M20_TR40_Gentle-Train.wav": {
+      "codec_name": "pcm_s16le",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 1,
+      "time_base": "1/48000",
+      "duration_ts": 289440,
+      "duration": "6.030000",
+      "bit_rate": "768000",
+      "sha256": "f793f1bcb116c1c333c0ee0139c4741791bf789a4ab3d9bb61e8c135d12f78de",
+      "decoded_samples_per_channel": 289440,
+      "peaks_dBFS": [
+        -2.125
+      ]
+    },
+    "audio/score/水脈.m4a": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "time_base": "1/48000",
+      "start_time": "0.000000",
+      "duration_ts": 10224000,
+      "duration": "213.000000",
+      "bit_rate": "145886",
+      "sha256": "5cc60e48e882535a321f6e22fa921c9149b8a78b9dafdc5faf05b2cfab9979bb",
+      "decoded_samples_per_channel": 10224000,
+      "peaks_dBFS": [
+        -6.27,
+        -2.457
+      ]
+    },
+    "audio/score/水脈.mid": {
+      "type": 1,
+      "tracks": 6,
+      "ppq": 960,
+      "length_s": 209.09712,
+      "note_on": 353,
+      "overlapping_notes": 0,
+      "unclosed": 0,
+      "sha256": "e35021d56fe153246b547f65d3dd5d7de230f617e04a5326a4929298917b45b8"
+    }
+  },
+  "mix": {
+    "EBU_R128_readback": {
+      "integrated_LUFS": -18.7,
+      "range_LU": 12.8,
+      "max_dBTP": -2.8
+    },
+    "alignment_2s_t_channel_lag_correlation": [
+      [
+        1,
+        0,
+        0,
+        0.999785
+      ],
+      [
+        1,
+        1,
+        0,
+        0.999863
+      ],
+      [
+        26,
+        0,
+        0,
+        0.999883
+      ],
+      [
+        26,
+        1,
+        0,
+        0.999928
+      ],
+      [
+        48,
+        0,
+        0,
+        0.99999
+      ],
+      [
+        48,
+        1,
+        0,
+        0.999986
+      ],
+      [
+        97,
+        0,
+        0,
+        0.999988
+      ],
+      [
+        97,
+        1,
+        0,
+        0.999981
+      ],
+      [
+        126,
+        0,
+        0,
+        0.999987
+      ],
+      [
+        126,
+        1,
+        0,
+        0.999991
+      ],
+      [
+        163,
+        0,
+        0,
+        0.999986
+      ],
+      [
+        163,
+        1,
+        0,
+        0.999973
+      ],
+      [
+        185,
+        0,
+        0,
+        0.999993
+      ],
+      [
+        185,
+        1,
+        0,
+        0.999995
+      ],
+      [
+        210,
+        0,
+        0,
+        0.999823
+      ],
+      [
+        210,
+        1,
+        0,
+        0.999838
+      ]
+    ],
+    "comparison_method": "AAC fully decoded before PCM trim to avoid packet seek rounding. 16 kHz mono, relative mean power.",
+    "max_delta_db": {
+      "wide_db": 0.04,
+      "bass_db": 0.02
+    },
+    "windows_WAV": [
+      {
+        "start_s": 0.0,
+        "end_s": 1.5,
+        "windows": 6,
+        "bass_db": -39.27,
+        "wide_db": -37.84
+      },
+      {
+        "start_s": 1.75,
+        "end_s": 2.5,
+        "windows": 3,
+        "bass_db": -37.45,
+        "wide_db": -32.56
+      },
+      {
+        "start_s": 36.75,
+        "end_s": 39.75,
+        "windows": 12,
+        "bass_db": -30.33,
+        "wide_db": -22.62
+      },
+      {
+        "start_s": 48.0,
+        "end_s": 53.0,
+        "windows": 20,
+        "bass_db": -18.9,
+        "wide_db": -14.58
+      },
+      {
+        "start_s": 62.0,
+        "end_s": 63.5,
+        "windows": 6,
+        "bass_db": -27.98,
+        "wide_db": -23.12
+      },
+      {
+        "start_s": 94.75,
+        "end_s": 97.0,
+        "windows": 9,
+        "bass_db": -30.1,
+        "wide_db": -23.66
+      },
+      {
+        "start_s": 97.0,
+        "end_s": 101.75,
+        "windows": 19,
+        "bass_db": -31.99,
+        "wide_db": -18.82
+      },
+      {
+        "start_s": 101.75,
+        "end_s": 104.75,
+        "windows": 12,
+        "bass_db": -31.52,
+        "wide_db": -24.26
+      },
+      {
+        "start_s": 125.0,
+        "end_s": 127.25,
+        "windows": 9,
+        "bass_db": -31.55,
+        "wide_db": -19.03
+      },
+      {
+        "start_s": 126.0,
+        "end_s": 131.25,
+        "windows": 21,
+        "bass_db": -30.72,
+        "wide_db": -17.43
+      },
+      {
+        "start_s": 131.25,
+        "end_s": 133.75,
+        "windows": 10,
+        "bass_db": -31.06,
+        "wide_db": -23.22
+      },
+      {
+        "start_s": 163.75,
+        "end_s": 172.25,
+        "windows": 34,
+        "bass_db": -33.1,
+        "wide_db": -17.75
+      },
+      {
+        "start_s": 172.5,
+        "end_s": 175.5,
+        "windows": 12,
+        "bass_db": -28.76,
+        "wide_db": -24.44
+      },
+      {
+        "start_s": 185.0,
+        "end_s": 194.0,
+        "windows": 36,
+        "bass_db": -18.52,
+        "wide_db": -15.43
+      },
+      {
+        "start_s": 207.75,
+        "end_s": 209.0,
+        "windows": 5,
+        "bass_db": -35.61,
+        "wide_db": -32.08
+      },
+      {
+        "start_s": 210.0,
+        "end_s": 213.0,
+        "windows": 12,
+        "bass_db": -39.81,
+        "wide_db": -38.12
+      }
+    ],
+    "windows_decoded_AAC": [
+      {
+        "start_s": 0.0,
+        "end_s": 1.5,
+        "windows": 6,
+        "bass_db": -39.28,
+        "wide_db": -37.86
+      },
+      {
+        "start_s": 1.75,
+        "end_s": 2.5,
+        "windows": 3,
+        "bass_db": -37.47,
+        "wide_db": -32.6
+      },
+      {
+        "start_s": 36.75,
+        "end_s": 39.75,
+        "windows": 12,
+        "bass_db": -30.33,
+        "wide_db": -22.63
+      },
+      {
+        "start_s": 48.0,
+        "end_s": 53.0,
+        "windows": 20,
+        "bass_db": -18.9,
+        "wide_db": -14.59
+      },
+      {
+        "start_s": 62.0,
+        "end_s": 63.5,
+        "windows": 6,
+        "bass_db": -27.99,
+        "wide_db": -23.13
+      },
+      {
+        "start_s": 94.75,
+        "end_s": 97.0,
+        "windows": 9,
+        "bass_db": -30.11,
+        "wide_db": -23.67
+      },
+      {
+        "start_s": 97.0,
+        "end_s": 101.75,
+        "windows": 19,
+        "bass_db": -31.99,
+        "wide_db": -18.82
+      },
+      {
+        "start_s": 101.75,
+        "end_s": 104.75,
+        "windows": 12,
+        "bass_db": -31.53,
+        "wide_db": -24.26
+      },
+      {
+        "start_s": 125.0,
+        "end_s": 127.25,
+        "windows": 9,
+        "bass_db": -31.55,
+        "wide_db": -19.04
+      },
+      {
+        "start_s": 126.0,
+        "end_s": 131.25,
+        "windows": 21,
+        "bass_db": -30.73,
+        "wide_db": -17.43
+      },
+      {
+        "start_s": 131.25,
+        "end_s": 133.75,
+        "windows": 10,
+        "bass_db": -31.07,
+        "wide_db": -23.23
+      },
+      {
+        "start_s": 163.75,
+        "end_s": 172.25,
+        "windows": 34,
+        "bass_db": -33.11,
+        "wide_db": -17.76
+      },
+      {
+        "start_s": 172.5,
+        "end_s": 175.5,
+        "windows": 12,
+        "bass_db": -28.77,
+        "wide_db": -24.45
+      },
+      {
+        "start_s": 185.0,
+        "end_s": 194.0,
+        "windows": 36,
+        "bass_db": -18.52,
+        "wide_db": -15.44
+      },
+      {
+        "start_s": 207.75,
+        "end_s": 209.0,
+        "windows": 5,
+        "bass_db": -35.62,
+        "wide_db": -32.1
+      },
+      {
+        "start_s": 210.0,
+        "end_s": 213.0,
+        "windows": 12,
+        "bass_db": -39.81,
+        "wide_db": -38.13
+      }
+    ]
+  },
+  "animatic_only": {
+    "video": {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 480,
+      "height": 202,
+      "avg_frame_rate": "12/1",
+      "duration": "213.000000",
+      "nb_frames": "2556",
+      "disposition": {
+        "attached_pic": 0
+      }
+    },
+    "audio": [
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "24000",
+        "channels": 1,
+        "avg_frame_rate": "0/0",
+        "duration": "213.000000",
+        "nb_frames": "4994",
+        "disposition": {
+          "attached_pic": 0
+        }
+      }
+    ],
+    "duration_s": 213.0,
+    "start_s": 0,
+    "end_s_exclusive": 213.0,
+    "sample_fps": 1.0,
+    "crop": null,
+    "expected_samples": 213,
+    "actual_samples": 213,
+    "note": "Times are targets, not source PTS. Gray changes flag places to inspect, not cuts or grades.",
+    "full_decode": true,
+    "checked_frame_timestamps": 2556,
+    "sha256": "20fa854349824118c453ae571a5525489c9801caf94321e8162ce22d9d287d8f"
+  },
+  "final_motion_picture": null
+}

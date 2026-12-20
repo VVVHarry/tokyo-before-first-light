@@ -1,0 +1,25 @@
+work/
+review/gate/
+**/__pycache__
+*.blend[0-9]
+.DS_Store
+
+# Local archive and optional release downloads
+.release-*/
+/README.local.md
+/src/
+/scene/v0[1-5]/
+/scene/v06/*.blend
+/film/*.mp4
+/audio/cinema/layers/*.wav
+/audio/cinema/stems/
+/audio/cinema/mix/
+/audio/cinema/print/*.wav
+!/audio/cinema/print/M20_TR40_Gentle-Train.wav
+/audio/foley/
+/audio/mix/
+/audio/stems/
+/docs/制作复盘/
+/始発以前.html
+*.mov
+*.zip

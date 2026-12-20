@@ -1,0 +1,26 @@
+{
+  "link": "https://polyhaven.com/a/concrete_floor_02",
+  "license": "CC0",
+  "entries": {
+    "concrete_floor_02_Diffuse.jpg": {
+      "size": 3310792,
+      "md5": "769c7bf30050cc57be848a67d5c20270",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_02/concrete_floor_02_diff_2k.jpg"
+    },
+    "concrete_floor_02_Rough.jpg": {
+      "size": 1417673,
+      "md5": "63b266940d40787b56822b7882819711",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_02/concrete_floor_02_rough_2k.jpg"
+    },
+    "concrete_floor_02_nor_gl.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_02/concrete_floor_02_nor_gl_2k.jpg",
+      "size": 935810,
+      "md5": "3cc9918473a0c3d5ecb10f0ddc7e218d"
+    },
+    "concrete_floor_02_Displacement.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_02/concrete_floor_02_disp_2k.jpg",
+      "size": 438795,
+      "md5": "47e3174e4c98a32ba27de9f02793d56f"
+    }
+  }
+}

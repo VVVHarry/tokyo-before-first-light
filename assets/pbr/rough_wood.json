@@ -1,0 +1,26 @@
+{
+  "link": "https://polyhaven.com/a/rough_wood",
+  "license": "CC0",
+  "entries": {
+    "rough_wood_Diffuse.jpg": {
+      "size": 2223327,
+      "md5": "f5f9c55696f047ceaa49dc97c5aa5526",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_diff_2k.jpg"
+    },
+    "rough_wood_Rough.jpg": {
+      "size": 810338,
+      "md5": "832d6d549a8e76c16b9af2586f429d6c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_rough_2k.jpg"
+    },
+    "rough_wood_nor_gl.jpg": {
+      "size": 2520021,
+      "md5": "62594f2d00eb246581b9d4fde30209f1",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_nor_gl_2k.jpg"
+    },
+    "rough_wood_Displacement.jpg": {
+      "size": 418227,
+      "md5": "4e04c41245146e21ca500ff72eac74d9",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_disp_2k.jpg"
+    }
+  }
+}

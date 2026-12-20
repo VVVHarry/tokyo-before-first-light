@@ -1,0 +1,80 @@
+{
+ "before": 4,
+ "callback_count": 5111,
+ "corrupted": 0,
+ "currentTime": 213,
+ "decodedAudioBytes": 8351744,
+ "dropped": 0,
+ "duration": 213,
+ "elapsed": 213.08340000000595,
+ "endUTC": "2026-12-20T07:35:17Z",
+ "ended": true,
+ "errors": [],
+ "events": [
+  [
+   "play",
+   1,
+   0,
+   4
+  ],
+  [
+   "playing",
+   1,
+   0,
+   4
+  ],
+  [
+   "pause",
+   213083,
+   213,
+   4
+  ],
+  [
+   "ended",
+   213083,
+   213,
+   4
+  ]
+ ],
+ "filename": "始発以前.mp4",
+ "frame_numbers_observed": 5111,
+ "h": 536,
+ "method": "Local clean headless Chromium, 1280x536, rate=1. OS audio output disabled. Decoder telemetry and requestVideoFrameCallback only. Missing callbacks are distinct from dropped frames.",
+ "missed_callbacks_by_shot": {
+  "01_K": 1,
+  "02_K": 0,
+  "03_K": 0,
+  "04_K": 0,
+  "05_K": 0,
+  "06_K": 0,
+  "07_K": 0,
+  "08_K": 0,
+  "09_K": 0,
+  "10_K": 0,
+  "11_S": 0,
+  "12_E": 0,
+  "13_A": 0,
+  "14_A": 0,
+  "15_A": 0,
+  "16_A": 0,
+  "17_M": 0,
+  "18_M": 0,
+  "19_M": 0,
+  "20_M": 0,
+  "21_M": 0,
+  "22_R": 0,
+  "23_R": 0,
+  "24_R": 0,
+  "25_R": 0,
+  "26_R": 0,
+  "27_R": 0,
+  "28_S": 0,
+  "29_K": 0
+ },
+ "muted": false,
+ "rate": 1,
+ "sha256": "3d27d29cf2a4e87c805fd9a76386d5c494ebcd105dc530a6d747b62c681f8aa2",
+ "startUTC": "2026-12-20T07:31:41Z",
+ "total": 5112,
+ "w": 1280
+}

@@ -1,0 +1,101 @@
+{
+  "repository": "VVVHarry/tokyo-before-first-light",
+  "assets": [
+    {
+      "group": "film",
+      "tag": "v06",
+      "name": "tokyo-before-first-light.mp4",
+      "path": "film/始発以前.mp4",
+      "bytes": 794170356,
+      "sha256": "3d27d29cf2a4e87c805fd9a76386d5c494ebcd105dc530a6d747b62c681f8aa2"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "A.blend",
+      "path": "scene/v06/A.blend",
+      "bytes": 45573290,
+      "sha256": "961a7598100620ce87e010065396f65341516c5bc4c69d5d63a181f68a1f3a5c"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "E.blend",
+      "path": "scene/v06/E.blend",
+      "bytes": 13214113,
+      "sha256": "e10d2ade23b0674cfe98ec02a6222cf7fb673af5cbfbda27af6845164cfe8696"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "K.blend",
+      "path": "scene/v06/K.blend",
+      "bytes": 94962157,
+      "sha256": "80d88d38b793eb30033e15036b718bbcff830a5269c1feb74a5e48734a6bce6a"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "M.blend",
+      "path": "scene/v06/M.blend",
+      "bytes": 33536790,
+      "sha256": "ca0016be8b187640370dec57d3682bbcb09f8a29d109152f2431bf63bc1bf421"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "R.blend",
+      "path": "scene/v06/R.blend",
+      "bytes": 156539966,
+      "sha256": "e9f2a4dcaf619715503f198286c53ae17c332b99aaadbf450213de5172c23f28"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "S.blend",
+      "path": "scene/v06/S.blend",
+      "bytes": 95746158,
+      "sha256": "177d7effa6a5a0962b032ed9cb5d0d5ee3a224ebd2867cf144a2567e5d930263"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "01_city.wav",
+      "path": "audio/cinema/layers/01_city.wav",
+      "bytes": 61344044,
+      "sha256": "984fe05b8ace38b71c503db3a0a759aa1b835e501f33ee9c3b9fea0a57f58e73"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "02_rail.wav",
+      "path": "audio/cinema/layers/02_rail.wav",
+      "bytes": 61344044,
+      "sha256": "3903504eafd8ea27e29f054bac1abc18eb7fc7ef1cb545ee052b049ce4560179"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "03_hardware.wav",
+      "path": "audio/cinema/layers/03_hardware.wav",
+      "bytes": 61344044,
+      "sha256": "54033c519e27f11370b00daefde5c8bd60f3880a50240e13bd59a8be0b8b0fe6"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "04_signals.wav",
+      "path": "audio/cinema/layers/04_signals.wav",
+      "bytes": 61344044,
+      "sha256": "8db4e81eee5abb3081b635a209f111410d49d77d8bfa3b030e6b16bfc3f17dfd"
+    },
+    {
+      "group": "edit",
+      "tag": "v06-editing",
+      "name": "05_music.wav",
+      "path": "audio/cinema/layers/05_music.wav",
+      "bytes": 61344044,
+      "sha256": "2f5637f09631337013f76715f4ba28581e4f53cbfa796e50b78117fbe1d483fa"
+    }
+  ]
+}

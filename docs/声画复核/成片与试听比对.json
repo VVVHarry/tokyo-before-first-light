@@ -1,0 +1,22 @@
+{
+ "04_signals.wav": {
+  "equal_bytes": 81792058,
+  "sha256": "025bb4742fcf8bd2019d4379a560556b34eb0ea1bffa511e1eceed5c8091d67f"
+ },
+ "M20_TR40_Gentle-Train.mid": {
+  "equal_bytes": 381,
+  "sha256": "7f6fbbd93d3ccc41683ccdd5bddd888c51105cef2f8ff6f7abba9ea4ab3481a5"
+ },
+ "M20_TR40_Gentle-Train.wav": {
+  "equal_bytes": 679724,
+  "sha256": "12577b2b865528f9fa7261372b90bf21df0941e60216ee3d7f8877769dcdd1f4"
+ },
+ "始発以前.wav": {
+  "equal_bytes": 61344102,
+  "sha256": "18af3e6db8452110428d9752d497898b91830b91715895313992ef03eceb09b3"
+ },
+ "提示音与车门标签.txt": {
+  "equal_bytes": 7198,
+  "sha256": "efa8d950ef5caa3ca8f39f53692ff4e07a634947a5f9e52f5096625407e6b791"
+ }
+}

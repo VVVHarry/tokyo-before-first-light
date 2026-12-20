@@ -1,0 +1,63 @@
+{
+ "blender": "5.3.1",
+ "fail_above_1lsb": 0,
+ "fps": 24,
+ "markers": 29,
+ "media": [
+  {
+   "channel": 1,
+   "file": "//../audio/cinema/layers/05_music.wav",
+   "first": 1,
+   "frames": 5112,
+   "label": "05　劇伴「水脈」"
+  },
+  {
+   "channel": 2,
+   "file": "//../audio/cinema/layers/04_signals.wav",
+   "first": 1,
+   "frames": 5112,
+   "label": "04　チャイム・発車音"
+  },
+  {
+   "channel": 3,
+   "file": "//../audio/cinema/layers/03_hardware.wav",
+   "first": 1,
+   "frames": 5112,
+   "label": "03　ドア機構"
+  },
+  {
+   "channel": 4,
+   "file": "//../audio/cinema/layers/02_rail.wav",
+   "first": 1,
+   "frames": 5112,
+   "label": "02　走行音"
+  },
+  {
+   "channel": 5,
+   "file": "//../audio/cinema/layers/01_city.wav",
+   "first": 1,
+   "frames": 5112,
+   "label": "01　街と川"
+  },
+  {
+   "channel": 6,
+   "file": "//../film/始発以前.mp4",
+   "first": 1,
+   "frames": 5112,
+   "label": "本編　始発以前"
+  }
+ ],
+ "pairs": 10224000,
+ "peak_error": 0.0,
+ "rate": 48000,
+ "readout": {
+  "accuracy": 256,
+  "duplicate_final_block_excluded": 128,
+  "end_exclusive": 10224000,
+  "first_sample": 0,
+  "raw_pairs": 10224128
+ },
+ "rms_error": 0.0,
+ "sha256": "f8dd5dd1e0dd51117e27167f534e51543200af302a4aeb100a5bced9e9f1a377",
+ "utc": "2026-12-20T08:49:51Z"
+}

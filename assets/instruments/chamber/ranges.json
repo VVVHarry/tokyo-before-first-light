@@ -1,0 +1,41 @@
+{
+  "bow": {
+    "57": "susvib_A2_v1_1.wav",
+    "47": "susvib_B1_v1_1.wav",
+    "36": "susvib_C1_v1_1.wav",
+    "60": "susvib_C3_v1_1.wav",
+    "50": "susvib_D2_v1_1.wav",
+    "40": "susvib_E1_v1_1.wav",
+    "64": "susvib_E3_v1_1.wav",
+    "53": "susvib_F2_v1_1.wav",
+    "43": "susvib_G1_v1_1.wav"
+  },
+  "plucked": {
+    "57": "pizzT_A2_v1_RR1.wav",
+    "47": "pizzT_B1_v1_RR1.wav",
+    "36": "pizzT_C1_v1_RR1.wav",
+    "60": "pizzT_C3_v1_RR1.wav",
+    "50": "pizzT_D2_v1_RR1.wav",
+    "40": "pizzT_E1_v1_RR1.wav",
+    "64": "pizzT_E3_v1_RR1.wav",
+    "53": "pizzT_F2_v1_RR1.wav",
+    "43": "pizzT_G1_v1_RR1.wav"
+  },
+  "reed": {
+    "58": "DCClar_susLong_A#2_v1_rr1_sum.wav",
+    "70": "DCClar_susLong_A#3_v1_rr1_sum.wav",
+    "50": "DCClar_susLong_D2_v1_rr1_sum.wav",
+    "62": "DCClar_susLong_D3_v1_rr1_sum.wav",
+    "74": "DCClar_susLong_D4_v1_rr1_sum.wav",
+    "53": "DCClar_susLong_F2_v1_rr1_sum.wav",
+    "65": "DCClar_susLong_F3_v1_rr1_sum.wav"
+  },
+  "air": {
+    "69": "LDFlute_susNV_A3_v1_1.wav",
+    "81": "LDFlute_susNV_A4_v1_1.wav",
+    "60": "LDFlute_susNV_C3_v1_1.wav",
+    "72": "LDFlute_susNV_C4_v1_1.wav",
+    "64": "LDFlute_susNV_E3_v1_1.wav",
+    "76": "LDFlute_susNV_E4_v1_1.wav"
+  }
+}

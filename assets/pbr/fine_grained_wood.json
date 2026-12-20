@@ -1,0 +1,21 @@
+{
+  "link": "https://polyhaven.com/a/fine_grained_wood",
+  "license": "CC0",
+  "entries": {
+    "fine_grained_wood_Diffuse.jpg": {
+      "size": 336305,
+      "md5": "3db9decdde678e087e67ff99d30c0a73",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_col_1k.jpg"
+    },
+    "fine_grained_wood_Rough.jpg": {
+      "size": 215155,
+      "md5": "5e29204cca6747b5df219e9a7255540f",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_rough_1k.jpg"
+    },
+    "fine_grained_wood_nor_gl.jpg": {
+      "size": 193626,
+      "md5": "a9e33e87ea5c32945fc30553767b7046",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "link": "https://polyhaven.com/a/chipped_concrete",
+  "license": "CC0",
+  "entries": {
+    "chipped_concrete_Diffuse.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chipped_concrete/chipped_concrete_diff_2k.jpg",
+      "md5": "1a3286f53819758efcb4b84dd0734048",
+      "size": 2857897
+    },
+    "chipped_concrete_Rough.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chipped_concrete/chipped_concrete_rough_2k.jpg",
+      "md5": "50f9a9d5338db0a3ad8f5fecf2d3ac4c",
+      "size": 1260950
+    },
+    "chipped_concrete_nor_gl.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chipped_concrete/chipped_concrete_nor_gl_2k.jpg",
+      "md5": "6c3db49026151dc07e45d96189f0bd59",
+      "size": 3682843
+    },
+    "chipped_concrete_Displacement.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chipped_concrete/chipped_concrete_disp_2k.jpg",
+      "md5": "95a6e4704bd4779fd796eb24f68950be",
+      "size": 1572398
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "link": "https://polyhaven.com/a/rusty_metal_02",
+  "license": "CC0",
+  "entries": {
+    "rusty_metal_02_Diffuse.jpg": {
+      "size": 1952454,
+      "md5": "385195f8de0117418d99dc1d06b7ff38",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_diff_2k.jpg"
+    },
+    "rusty_metal_02_Rough.jpg": {
+      "size": 411581,
+      "md5": "b3cde2ae9c01ae694d19ea0fa5d38bca",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_rough_2k.jpg"
+    },
+    "rusty_metal_02_nor_gl.jpg": {
+      "size": 1307478,
+      "md5": "9d55427ccd90c8f54293232c87e36933",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_nor_gl_2k.jpg"
+    },
+    "rusty_metal_02_Displacement.jpg": {
+      "size": 704302,
+      "md5": "1addac9f8554df8d65a05cf5c2ca0947",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_disp_2k.jpg"
+    }
+  }
+}

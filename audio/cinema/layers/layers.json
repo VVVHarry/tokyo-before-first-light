@@ -1,0 +1,48 @@
+{
+  "rate": 48000,
+  "count": 10224000,
+  "mix": "18af3e6db8452110428d9752d497898b91830b91715895313992ef03eceb09b3",
+  "tool": "b421a268d64bc2f3c624e930a3750959d2192e6223e57a5926faf78fda089185",
+  "float_sources": {
+    "01_city": "c3f83c18cf8e0c7f8bc27c2250fc0e71703ee33347ac66659ce2c9417adc7d00",
+    "02_rail": "88d296b071ccd2bd165c4e77b4e2f1c98bc62d5df98a4a12df05606f506833c6",
+    "03_hardware": "5af125c5aeead8bf5a4b7c661ff14eb4a2ce72ca5884f9224e62b8fdde75fc7d",
+    "04_signals": "025bb4742fcf8bd2019d4379a560556b34eb0ea1bffa511e1eceed5c8091d67f",
+    "05_music": "879a843df67eed652200d182e286d4ca129adc7498e507cf09be9c9d02ff51fc"
+  },
+  "tracks": {
+    "01_city": "984fe05b8ace38b71c503db3a0a759aa1b835e501f33ee9c3b9fea0a57f58e73",
+    "02_rail": "3903504eafd8ea27e29f054bac1abc18eb7fc7ef1cb545ee052b049ce4560179",
+    "03_hardware": "54033c519e27f11370b00daefde5c8bd60f3880a50240e13bd59a8be0b8b0fe6",
+    "04_signals": "8db4e81eee5abb3081b635a209f111410d49d77d8bfa3b030e6b16bfc3f17dfd",
+    "05_music": "2f5637f09631337013f76715f4ba28581e4f53cbfa796e50b78117fbe1d483fa"
+  },
+  "residual_carrier": "01_city",
+  "peak_residual_in_24bit_steps": 3,
+  "residual_dBFS": -139.9175546990386,
+  "readback": {
+    "sample_pairs_equal": 10224000,
+    "peaks_in_signed_24_bit": {
+      "01_city": [
+        2344011,
+        2750412
+      ],
+      "02_rail": [
+        5924106,
+        6221760
+      ],
+      "03_hardware": [
+        2834635,
+        2562900
+      ],
+      "04_signals": [
+        3936775,
+        4350492
+      ],
+      "05_music": [
+        3534975,
+        5645776
+      ]
+    }
+  }
+}

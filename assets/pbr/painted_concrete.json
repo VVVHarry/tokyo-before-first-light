@@ -1,0 +1,26 @@
+{
+  "link": "https://polyhaven.com/a/painted_concrete",
+  "license": "CC0",
+  "entries": {
+    "painted_concrete_Diffuse.jpg": {
+      "size": 4055196,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_concrete/painted_concrete_diff_2k.jpg",
+      "md5": "3274f799337026bef29965dc3ac158c5"
+    },
+    "painted_concrete_Rough.jpg": {
+      "size": 1926276,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_concrete/painted_concrete_rough_2k.jpg",
+      "md5": "61290f4d2dbc4f2b99c599ec0585baa0"
+    },
+    "painted_concrete_nor_gl.jpg": {
+      "size": 2786551,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_concrete/painted_concrete_nor_gl_2k.jpg",
+      "md5": "1fd68f0a87901ef3e4235bf24d32b210"
+    },
+    "painted_concrete_Displacement.jpg": {
+      "size": 1146722,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_concrete/painted_concrete_disp_2k.jpg",
+      "md5": "84c8cf3803ff359f1a7cccaef0ac57e8"
+    }
+  }
+}

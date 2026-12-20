@@ -1,0 +1,349 @@
+{
+ "csv_rows": 565,
+ "tracks": {
+  "A": {
+   "count": 36,
+   "within_source_time": 36,
+   "delay_ms": [
+    13.419,
+    162.451
+   ],
+   "first": {
+    "at_s": 81.6666,
+    "arrive_s": 81.826896,
+    "car": 1,
+    "bogie": 1,
+    "axle": 1,
+    "position_m": -10.443,
+    "pan": 0.187074,
+    "distance_m": 54.997722,
+    "frame_nearest": 1961,
+    "velocity_mps": 11.593396,
+    "nearest_frame_offset_mm": 0.78,
+    "delay_ms": 160.296,
+    "in_audio_window": true,
+    "index": "13_A"
+   },
+   "nearest": {
+    "at_s": 92.600912,
+    "arrive_s": 92.614331,
+    "car": 2,
+    "bogie": 1,
+    "axle": 1,
+    "position_m": 42.13,
+    "pan": -0.581627,
+    "distance_m": 4.603837,
+    "frame_nearest": 2223,
+    "velocity_mps": 1.315143,
+    "nearest_frame_offset_mm": -23.26,
+    "delay_ms": 13.419,
+    "in_audio_window": true,
+    "index": "14_A"
+   },
+   "outside": []
+  },
+  "M": {
+   "count": 99,
+   "within_source_time": 97,
+   "delay_ms": [
+    3.799,
+    191.2
+   ],
+   "first": {
+    "at_s": 113.046429,
+    "arrive_s": 113.214507,
+    "car": 1,
+    "bogie": 1,
+    "axle": 1,
+    "position_m": -55.76,
+    "pan": -0.849926,
+    "distance_m": 57.667622,
+    "frame_nearest": 2714,
+    "velocity_mps": 11.203571,
+    "nearest_frame_offset_mm": -53.37,
+    "delay_ms": 168.078,
+    "in_audio_window": true,
+    "index": "17_M"
+   },
+   "nearest": {
+    "at_s": 145.666856,
+    "arrive_s": 145.670655,
+    "car": 1,
+    "bogie": 1,
+    "axle": 2,
+    "position_m": 50.27,
+    "pan": -0.055763,
+    "distance_m": 2.017558,
+    "frame_nearest": 3497,
+    "velocity_mps": 9.176176,
+    "nearest_frame_offset_mm": -1.73,
+    "delay_ms": 3.799,
+    "in_audio_window": true,
+    "index": "21_M"
+   },
+   "outside": [
+    {
+     "at_s": 147.721518,
+     "arrive_s": 147.806639,
+     "car": 3,
+     "bogie": 2,
+     "axle": 2,
+     "position_m": 23.087,
+     "pan": 0.025296,
+     "distance_m": 45.199683,
+     "frame_nearest": 3546,
+     "velocity_mps": 11.087011,
+     "nearest_frame_offset_mm": -146.09,
+     "delay_ms": 85.121,
+     "in_audio_window": false,
+     "index": "22_R"
+    },
+    {
+     "at_s": 147.741254,
+     "arrive_s": 147.927615,
+     "car": 6,
+     "bogie": 2,
+     "axle": 2,
+     "position_m": -30.694,
+     "pan": 0.026879,
+     "distance_m": 98.957407,
+     "frame_nearest": 3547,
+     "velocity_mps": 11.105366,
+     "nearest_frame_offset_mm": 97.16,
+     "delay_ms": 186.361,
+     "in_audio_window": false,
+     "index": "22_R"
+    }
+   ]
+  },
+  "K": {
+   "count": 48,
+   "within_source_time": 48,
+   "delay_ms": [
+    15.59,
+    87.364
+   ],
+   "first": {
+    "at_s": 48.157249,
+    "arrive_s": 48.172924,
+    "car": 1,
+    "bogie": 1,
+    "axle": 1,
+    "position_m": 9.72,
+    "pan": 0.600731,
+    "distance_m": 5.378146,
+    "frame_nearest": 1157,
+    "velocity_mps": 5.052306,
+    "nearest_frame_offset_mm": 47.62,
+    "delay_ms": 15.675,
+    "in_audio_window": true,
+    "index": "08_K"
+   },
+   "nearest": {
+    "at_s": 48.559003,
+    "arrive_s": 48.574593,
+    "car": 1,
+    "bogie": 1,
+    "axle": 2,
+    "position_m": 9.72,
+    "pan": 0.629724,
+    "distance_m": 5.348674,
+    "frame_nearest": 1166,
+    "velocity_mps": 5.401833,
+    "nearest_frame_offset_mm": -93.52,
+    "delay_ms": 15.59,
+    "in_audio_window": true,
+    "index": "08_K"
+   },
+   "outside": []
+  },
+  "J": {
+   "count": 136,
+   "within_source_time": 135,
+   "delay_ms": [
+    10.598,
+    255.979
+   ],
+   "first": {
+    "at_s": 179.246248,
+    "arrive_s": 179.33393,
+    "car": 1,
+    "bogie": 2,
+    "axle": 2,
+    "position_m": -40.715,
+    "pan": 0.023133,
+    "distance_m": 30.083629,
+    "frame_nearest": 4303,
+    "velocity_mps": 1.414461,
+    "nearest_frame_offset_mm": 5.31,
+    "delay_ms": 87.682,
+    "in_audio_window": true,
+    "index": "26_R"
+   },
+   "nearest": {
+    "at_s": 183.210506,
+    "arrive_s": 183.221104,
+    "car": 3,
+    "bogie": 2,
+    "axle": 2,
+    "position_m": -68.743,
+    "pan": -0.725844,
+    "distance_m": 3.636145,
+    "frame_nearest": 4398,
+    "velocity_mps": 4.62551,
+    "nearest_frame_offset_mm": -10.05,
+    "delay_ms": 10.598,
+    "in_audio_window": true,
+    "index": "26_R"
+   },
+   "outside": [
+    {
+     "at_s": 196.348977,
+     "arrive_s": 196.60477,
+     "car": 4,
+     "bogie": 1,
+     "axle": 1,
+     "position_m": 57.84,
+     "pan": 0.174283,
+     "distance_m": 87.762339,
+     "frame_nearest": 4713,
+     "velocity_mps": 15.267672,
+     "nearest_frame_offset_mm": -238.75,
+     "delay_ms": 255.793,
+     "in_audio_window": false,
+     "index": "28_S"
+    }
+   ]
+  },
+  "B": {
+   "count": 160,
+   "within_source_time": 160,
+   "delay_ms": [
+    27.486,
+    246.723
+   ],
+   "first": {
+    "at_s": 176.86273,
+    "arrive_s": 177.056069,
+    "car": 1,
+    "bogie": 1,
+    "axle": 1,
+    "position_m": 13.361,
+    "pan": 0.979774,
+    "distance_m": 66.334409,
+    "frame_nearest": 4246,
+    "velocity_mps": 14.65,
+    "nearest_frame_offset_mm": -179.75,
+    "delay_ms": 193.339,
+    "in_audio_window": true,
+    "index": "25_R"
+   },
+   "nearest": {
+    "at_s": 183.888191,
+    "arrive_s": 183.915677,
+    "car": 2,
+    "bogie": 1,
+    "axle": 2,
+    "position_m": -67.462,
+    "pan": 0.959813,
+    "distance_m": 9.430369,
+    "frame_nearest": 4414,
+    "velocity_mps": 14.65,
+    "nearest_frame_offset_mm": 193.25,
+    "delay_ms": 27.486,
+    "in_audio_window": true,
+    "index": "26_R"
+   },
+   "outside": []
+  },
+  "G": {
+   "count": 43,
+   "within_source_time": 43,
+   "delay_ms": [
+    82.033,
+    167.635
+   ],
+   "first": {
+    "at_s": 147.150612,
+    "arrive_s": 147.318247,
+    "car": 1,
+    "bogie": 2,
+    "axle": 2,
+    "position_m": 17.73,
+    "pan": 0.096726,
+    "distance_m": 57.515551,
+    "frame_nearest": 3533,
+    "velocity_mps": 12.25,
+    "nearest_frame_offset_mm": -196.67,
+    "delay_ms": 167.635,
+    "in_audio_window": true,
+    "index": "21_M"
+   },
+   "nearest": {
+    "at_s": 156.320245,
+    "arrive_s": 156.402278,
+    "car": 6,
+    "bogie": 1,
+    "axle": 2,
+    "position_m": -16.598,
+    "pan": -0.167947,
+    "distance_m": 28.145396,
+    "frame_nearest": 3753,
+    "velocity_mps": 12.25,
+    "nearest_frame_offset_mm": -160.33,
+    "delay_ms": 82.033,
+    "in_audio_window": true,
+    "index": "22_R"
+   },
+   "outside": []
+  },
+  "H": {
+   "count": 43,
+   "within_source_time": 43,
+   "delay_ms": [
+    120.913,
+    257.149
+   ],
+   "first": {
+    "at_s": 183.781525,
+    "arrive_s": 184.038674,
+    "car": 2,
+    "bogie": 1,
+    "axle": 2,
+    "position_m": -16.598,
+    "pan": -0.335468,
+    "distance_m": 88.227665,
+    "frame_nearest": 4412,
+    "velocity_mps": 11.8,
+    "nearest_frame_offset_mm": 119.67,
+    "delay_ms": 257.149,
+    "in_audio_window": true,
+    "index": "26_R"
+   },
+   "nearest": {
+    "at_s": 184.628983,
+    "arrive_s": 184.749896,
+    "car": 2,
+    "bogie": 2,
+    "axle": 1,
+    "position_m": -16.598,
+    "pan": -0.357397,
+    "distance_m": 41.485306,
+    "frame_nearest": 4432,
+    "velocity_mps": 11.8,
+    "nearest_frame_offset_mm": -47.0,
+    "delay_ms": 120.913,
+    "in_audio_window": true,
+    "index": "27_R"
+   },
+   "outside": []
+  }
+ },
+ "geometric_candidates": 565,
+ "in_sweep_without_cue": [],
+ "max_residual": {
+  "position_mm": 0.0073,
+  "velocity_mps": 8.6e-07,
+  "travel_time_us": 0.98659285
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "link": "https://polyhaven.com/a/japanese_zelkova_bark",
+  "license": "CC0",
+  "entries": {
+    "japanese_zelkova_bark_Diffuse.jpg": {
+      "size": 1011629,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_zelkova_bark/japanese_zelkova_bark_diff_1k.jpg",
+      "md5": "25c394ed2385374b902da4fa1b92fe4a"
+    },
+    "japanese_zelkova_bark_Rough.jpg": {
+      "size": 470176,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_zelkova_bark/japanese_zelkova_bark_rough_1k.jpg",
+      "md5": "6809bea6f04e61ff814ea169fc52f21e"
+    },
+    "japanese_zelkova_bark_nor_gl.jpg": {
+      "size": 1086049,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_zelkova_bark/japanese_zelkova_bark_nor_gl_1k.jpg",
+      "md5": "065be9c99779b1f881a12207915df173"
+    },
+    "japanese_zelkova_bark_Displacement.jpg": {
+      "size": 512522,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_zelkova_bark/japanese_zelkova_bark_disp_1k.jpg",
+      "md5": "d00339e0a72673bba0d40b744508730b"
+    }
+  }
+}
