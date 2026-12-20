@@ -65,6 +65,13 @@ body.proposal {color-scheme:dark;--paper:#2d302e;--ink:#f0eadc;--muted:#c8c7b9;-
 .proposal ul,.proposal ol {padding-left:1.3rem;margin:.3rem 0 0}
 .proposal li+li {margin-top:.5rem}
 .proposal .foot a {text-underline-offset:.25em}
+body.screening {color-scheme:dark;--paper:#202421;--ink:#f2ebdd;--muted:#c9c6b7;--rule:#5d645d;--orange:#fbb491}
+.screening-intro {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:.65rem 1.4rem;padding:1.75rem 0 1rem}
+.screening-intro h1 {font:600 clamp(2.2rem,5.5vw,4.7rem)/1.18 var(--serif);letter-spacing:.09em}
+.screening video {display:block;width:100%;height:auto;aspect-ratio:1280/536;background:#101210}
+.screening-caption {display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.55rem 1.25rem;padding:.9rem 0 1.8rem;color:var(--muted);font-size:.88rem}
+.screening-caption a {text-underline-offset:.24em}
+.media-error {margin-top:.7rem;color:var(--accent)}
 @media(max-width:700px) {
   .wrap {width:calc(100% - 2rem)}
   .hero {min-height:340px}

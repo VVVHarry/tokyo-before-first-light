@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="在线观看东京微电影《始発以前》。3 分 33 秒，无对白。">
+<meta name="theme-color" content="#202421">
+<title>观看成片 · 始発以前</title>
+<link rel="stylesheet" href="site-assets/style.css">
+</head>
+<body class="screening">
+<a class="skip" href="#main">跳至播放器</a>
+<header class="wrap topline">
+  <a class="mark" href="index.html">← 项目首页</a>
+  <span class="series">03 / FILM</span>
+</header>
+<main id="main" class="wrap">
+  <header class="screening-intro">
+    <div><p class="eye">BEFORE FIRST LIGHT</p><h1 lang="ja">始発以前</h1></div>
+    <p class="meta">东京微电影　3 分 33 秒　无对白</p>
+  </header>
+  <video id="film" controls playsinline preload="metadata" width="1280" height="536" poster="site-assets/hijiribashi.webp" aria-label="播放微电影《始発以前》">
+    <source id="original" src="https://github.com/VVVHarry/tokyo-before-first-light/releases/download/v06/tokyo-before-first-light.mp4" type="video/mp4">
+    此浏览器无法使用 HTML 视频播放器。请从下方打开原版 MP4。
+  </video>
+  <p id="media-error" class="media-error" role="status" hidden>暂时无法载入视频。可以重试，或用下方链接打开原版 MP4。</p>
+  <div class="screening-caption">
+    <p>雨后的东京。北品川、蔵前、御茶ノ水和隅田川。</p>
+    <a id="original-link" href="https://github.com/VVVHarry/tokyo-before-first-light/releases/download/v06/tokyo-before-first-light.mp4">打开原版 MP4</a>
+  </div>
+</main>
+<footer class="wrap foot">《始発以前》　2026 年 12 月</footer>
+<script>
+const errorMessage = document.getElementById('media-error');
+for (const id of ['film', 'original']) {
+  document.getElementById(id).addEventListener('error', () => { errorMessage.hidden = false; });
+}
+document.getElementById('film').addEventListener('loadeddata', () => { errorMessage.hidden = true; });
+</script>
+</body>
+</html>

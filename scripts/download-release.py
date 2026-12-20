@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download original media from this project's private releases and check each file."""
+"""Download original media from this project's releases and verify each file."""
 
 import argparse
 import hashlib

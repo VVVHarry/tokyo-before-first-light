@@ -2,13 +2,13 @@
 
 东京雨后的无人微电影。北品川、蔵前、御茶ノ水和隅田川由三维模型重建。全长 **3 分 33 秒**，29 镜，1280 × 536，24 fps。
 
-[项目网站](https://vvvharry.github.io/tokyo-before-first-light-site/)提供构思报告、在线制作复盘和成片入口。离线可打开 [index.html](index.html)。
+[项目网站](https://vvvharry.github.io/tokyo-before-first-light-site/)提供构思报告、在线制作复盘和独立放映页。本地也可打开 [index.html](index.html) 浏览报告。
 
 ![圣桥望向神田川，三条线路在画面中交会](film/聖橋.jpg)
 
 ## 看成片
 
-在 [正式发布 v06](https://github.com/VVVHarry/tokyo-before-first-light/releases/tag/v06) 下载 `tokyo-before-first-light.mp4`。这是原片 `始発以前.mp4`，改用便于下载的英文文件名，视频和音轨均未转码。大小为 794,170,356 字节，约 757 MiB。发布附件只含这份 MP4。
+在 [在线播放](https://vvvharry.github.io/tokyo-before-first-light-site/watch.html)观看原片，也可从 [正式发布 v06](https://github.com/VVVHarry/tokyo-before-first-light/releases/tag/v06) 取得 MP4。视频和音轨均未转码。大小为 794,170,356 字节，约 757 MiB。正式发布仅附这份 MP4。
 
 ## 打开可编辑工程
 
@@ -42,4 +42,4 @@ python3 scripts/download-release.py
 
 历史工程、原渲染帧、预演、对照短片、完整进度日志、ProRes 和交付 ZIP 保留在本地。制作笔记中的部分原证据链接适用于完整本地工程。
 
-本仓库为私人存档。轨道交通旋律和标志的公开发行权利仍需核实。
+轨道交通旋律和标志的公开发行权利仍需核实。
