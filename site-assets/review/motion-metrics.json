@@ -1,0 +1,74 @@
+{
+  "method": "Adjacent-frame RMS of four-neighbor high-pass luma in fixed screen patches. Report proxies, not motion-compensated. MP4 includes grain, image processing and original encoding.",
+  "samples": [
+    {
+      "name": "platform",
+      "frames": [
+        740,
+        787
+      ],
+      "crop_xyxy": [
+        278,
+        84,
+        790,
+        404
+      ],
+      "metric_patch_xyxy": [
+        1050,
+        205,
+        1114,
+        269
+      ],
+      "hf_delta_rms_median": [
+        0.473,
+        2.349
+      ]
+    },
+    {
+      "name": "door",
+      "frames": [
+        841,
+        888
+      ],
+      "crop_xyxy": [
+        768,
+        51,
+        1280,
+        371
+      ],
+      "metric_patch_xyxy": [
+        1090,
+        182,
+        1154,
+        246
+      ],
+      "hf_delta_rms_median": [
+        0.439,
+        2.34
+      ]
+    },
+    {
+      "name": "saloon",
+      "frames": [
+        2425,
+        2472
+      ],
+      "crop_xyxy": [
+        370,
+        32,
+        882,
+        352
+      ],
+      "metric_patch_xyxy": [
+        167,
+        466,
+        215,
+        510
+      ],
+      "hf_delta_rms_median": [
+        2.413,
+        3.326
+      ]
+    }
+  ]
+}

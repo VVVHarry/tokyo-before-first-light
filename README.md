@@ -2,6 +2,8 @@
 
 东京雨后的无人微电影。北品川、蔵前、御茶ノ水和隅田川由三维模型重建。全长 **3 分 33 秒**，29 镜，1280 × 536，24 fps。
 
+[项目网站](https://vvvharry.github.io/tokyo-before-first-light-site/)提供构思报告、在线制作复盘和成片入口。离线可打开 [index.html](index.html)。
+
 ![圣桥望向神田川，三条线路在画面中交会](film/聖橋.jpg)
 
 ## 看成片
